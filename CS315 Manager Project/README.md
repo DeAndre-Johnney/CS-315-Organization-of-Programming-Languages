@@ -1,0 +1,1 @@
+The program was made in VSCode. VSCode has a "Run" button at the top of the window. The code will compile and run once that button is clicked. I recommend downloading all of the Java extensions in VSCode to avoid any errors.
